@@ -34,7 +34,7 @@ public class WeatherService {
         return updatedWeather;
     }
     @Transactional
-    @CacheEvict(value = "weather",key = "#city")
+//    @CacheEvict(value = "weather",key = "#city")
     public void deleteWeather(String city) {
         System.out.println("Removing weather data for city: " + city);
         weatherRepository.deleteByCity(city);
